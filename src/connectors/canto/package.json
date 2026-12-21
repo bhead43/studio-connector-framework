@@ -1,7 +1,7 @@
 {
   "name": "canto-media-connector",
   "description": "GraFx Media Connector for Canto DAM",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "Spicy Labs",
     "email": "admin@spicy-labs.com",
@@ -12,7 +12,8 @@
     "connectorName": "Canto",
     "iconUrl": "https://studio-cdn.chiligrafx.com/shared/demo-connectors/Canto_logo.svg",
     "options": {
-      "baseURL": null
+      "baseURL": null,
+      "fallbackToPreview": null
     },
     "mappings": {},
     "supportedAuth": [
